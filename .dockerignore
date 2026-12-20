@@ -1,0 +1,12 @@
+**
+!frontend/
+!frontend/src/
+!frontend/src/**
+!frontend/*.json
+!frontend/*.yaml
+!frontend/*.ts
+!frontend/index.html
+!*.go
+!go.mod
+!go.sum
+!schema.sql

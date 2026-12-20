@@ -1,0 +1,13 @@
+.cache/
+data/
+*.exe
+/messenger
+.env
+node_modules/
+dist/
+.env.*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
